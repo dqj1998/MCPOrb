@@ -59,7 +59,7 @@ hmac = "0.12"
 base64 = "0.22"
 zeroize = { version = "1", features = ["derive"] }
 chacha20poly1305 = "0.10"
-keyring = { version = "3", features = ["apple-native", "windows-native", "sync-secret-service"] }
+keyring = { version = "3", features = ["apple-native", "windows-native", "linux-native"] }
 notify = "6"
 
 [profile.release]
